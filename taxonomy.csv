@@ -1,0 +1,90 @@
+L1,L1_definition,L2,L2_definition
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Pay calculation,"Hours, rates, deductions, withholding or net amounts on paychecks."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Direct deposit,"Creating, transmitting or receiving direct deposits and ACH files."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Employee setup,"Employee profile, employment status and work location assignments."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Payroll schedules,"Pay frequencies, pay dates and payroll calendars."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Pay items and benefits,"Defining earnings, deductions, garnishments or employer contributions."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Leave accruals,"Tracking sick, vacation and other leave balances."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Time entry,Entering or approving hours and timesheets before calculation.
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Payroll run,"Creating, processing or finalizing batches of employee checks."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Payroll corrections,"Voids, reversals, reissues or edits to processed wages."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Historical payroll,"Entering prior checks, converted earnings or year-to-date amounts."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Special payroll,"Certified payroll, contractor jobs, union rates and workers compensation tracking."
+Payroll,"Configuring workers, processing payroll runs and delivering wages.",Payroll posting,Mapping or posting payroll distributions to the general ledger.
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",Form content,"Missing employees, corrections or incorrect values on wage and payroll tax forms."
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",Electronic filing,"Submission, rejection, status or acknowledgement of payroll filings."
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",Form availability,"Release timing, unavailable filing periods or missing form versions."
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",Form printing and delivery,Printing or distributing payroll returns and employee copies outside portals.
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",Filing enrollment,"Setting up agency credentials, authorization or electronic filing enrollment."
+Payroll compliance,"Preparing, correcting, submitting and delivering wage and payroll tax returns.",State file generation,Building state or local upload files and magnetic media before transmission.
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Bank data intake,"Connecting feeds, retrieving activity or importing statement files."
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Reconciliation,"Clearing, matching, balancing or reopening bank reconciliations."
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Bank account setup,"Maintaining bank details, account associations and defaults."
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Check printing,"Physical check stock, alignment, numbering and reprints including payroll."
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Check writing,Issuing or voiding nonpayroll checks outside bill payment.
+Banking,"Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",Positive pay,Generating bank check verification files or resolving format issues.
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Chart of accounts,"Account creation, numbering, types, merging and inactive accounts."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Journal entries,"Creating, correcting, reversing or posting journal transactions."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Write-up transactions,"Recording nonjournal checks, deposits, transfers or splits in the books."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Posting and balances,"Posting batches, opening balances or ledger totals that fail to tie."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Period and year close,"Advancing, locking, reopening or rolling forward book periods."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Account grouping and mapping,"Assigning grouping codes, tax codes or segment structures."
+General ledger,"Managing the chart, transaction posting, balances and accounting periods.",Budgeting,Entering or maintaining budget amounts by account and period.
+Reporting,"Designing, running and distributing financial and operational reports.",Report content,"Report selection, filters, periods, layout or incorrect displayed totals."
+Reporting,"Designing, running and distributing financial and operational reports.",Report output,"Printing, previewing or exporting reports when output fails."
+Reporting,"Designing, running and distributing financial and operational reports.",Report designer,"Editing saved report definitions, formulas or templates in the designer."
+Reporting,"Designing, running and distributing financial and operational reports.",Report packages,Combining reports into profiles or processing batches for several clients.
+Reporting,"Designing, running and distributing financial and operational reports.",Document layouts,"Designing reusable check, invoice or other business document layouts."
+Application access,"Starting the product, signing in and controlling staff access.",Launch or sign-in,Failure to open the application or authenticate before entering it.
+Application access,"Starting the product, signing in and controlling staff access.",Staff permissions,"Staff rights to clients, screens and tasks after signing in."
+Application access,"Starting the product, signing in and controlling staff access.",Hosted session,Opening or maintaining a remote or hosted desktop session.
+Needs clarification,"Cases requiring review because evidence is incomplete, conflicting or outside the current taxonomy.",Insufficient detail,Too little information to identify the task or specific symptom.
+Needs clarification,"Cases requiring review because evidence is incomplete, conflicting or outside the current taxonomy.",Ambiguous request,Multiple plausible drivers with no clear primary request.
+Needs clarification,"Cases requiring review because evidence is incomplete, conflicting or outside the current taxonomy.",Unmapped technical issue,A clear technical task falls outside every defined operational driver.
+Installation and licensing,"Deploying Accounting CS, keeping components current and activating licensed features.",Installation,"Initial setup, prerequisites, workstation installs and repairs."
+Installation and licensing,"Deploying Accounting CS, keeping components current and activating licensed features.",Software updates,"Downloading or applying program, data or tax table releases."
+Installation and licensing,"Deploying Accounting CS, keeping components current and activating licensed features.",License activation,Retrieving licenses or resolving missing licensed modules.
+Installation and licensing,"Deploying Accounting CS, keeping components current and activating licensed features.",Server migration,Moving the installation or shared directories to another host.
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",SQL connectivity,"SQL instance, service or database connection errors."
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Database maintenance,"Database upgrades, capacity, integrity and repair errors."
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Shared files,"Shared folder paths, network access and file system rights across workstations."
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Backup,Creating or scheduling copies of firm or client data.
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Restore,Recovering clients or firm data from saved copies.
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Record locking,"Concurrent edits, stale locks or clients reported in use."
+Database and recovery,"Maintaining SQL connections, data availability and recoverable client records.",Missing or inconsistent data,Unexplained loss or corruption of stored records across views.
+Application behavior,Runtime symptoms across the product when no specific failing workflow is identified.,Crash or freeze,Unexpected exits or unresponsive screens after startup.
+Application behavior,Runtime symptoms across the product when no specific failing workflow is identified.,Slow performance,Long delays across clients or tasks without a specific error.
+Application behavior,Runtime symptoms across the product when no specific failing workflow is identified.,Display and navigation,"Window placement, scaling, menus and workspace preferences."
+Application behavior,Runtime symptoms across the product when no specific failing workflow is identified.,General runtime error,Recurring application exceptions across screens with an identifiable error.
+Firm and client setup,"Managing firm defaults, staff profiles and client lifecycle settings.",Firm configuration,"Firm identity, offices, global preferences and defaults."
+Firm and client setup,"Managing firm defaults, staff profiles and client lifecycle settings.",Staff records,"Creating, editing or deactivating staff profiles apart from permissions."
+Firm and client setup,"Managing firm defaults, staff profiles and client lifecycle settings.",Client creation and templates,"Adding, copying or templating client records."
+Firm and client setup,"Managing firm defaults, staff profiles and client lifecycle settings.",Client maintenance,"Changing client identity, status, services or deletion settings."
+Firm and client setup,"Managing firm defaults, staff profiles and client lifecycle settings.",Client periods,"Defining the fiscal calendar, processing frequency or year end."
+Accounts payable,"Managing vendor records, outstanding bills and payments to suppliers.",Vendor setup,Creating or maintaining supplier records and payment terms.
+Accounts payable,"Managing vendor records, outstanding bills and payments to suppliers.",Bill entry,"Entering, changing or scheduling vendor invoices."
+Accounts payable,"Managing vendor records, outstanding bills and payments to suppliers.",Bill payment,"Selecting, paying or voiding payables and electronic supplier payments."
+Accounts payable,"Managing vendor records, outstanding bills and payments to suppliers.",Vendor credits and balances,Applying supplier credits or resolving open payable balances.
+Accounts receivable,Billing customers and tracking outstanding amounts and receipts.,Customer setup,"Maintaining customer records, terms and billing defaults."
+Accounts receivable,Billing customers and tracking outstanding amounts and receipts.,Invoices and items,"Creating sales items, invoices, recurring charges or sales tax lines."
+Accounts receivable,Billing customers and tracking outstanding amounts and receipts.,Customer receipts,"Recording, allocating or reversing incoming payments."
+Accounts receivable,Billing customers and tracking outstanding amounts and receipts.,Credits and collections,"Adjusting balances, credit memos, finance charges and customer statements."
+Payroll taxes and funding,Configuring payroll tax obligations and moving funds to agencies or impound accounts.,Tax setup,"Employer or employee jurisdictions, rates, exemptions and withholding settings."
+Payroll taxes and funding,Configuring payroll tax obligations and moving funds to agencies or impound accounts.,Liability balances,"Creating, reconciling or adjusting accrued payroll tax and deduction obligations."
+Payroll taxes and funding,Configuring payroll tax obligations and moving funds to agencies or impound accounts.,Agency payments,Scheduling or transmitting tax deposits and other liability payments.
+Payroll taxes and funding,Configuring payroll tax obligations and moving funds to agencies or impound accounts.,Impounding,"Collecting, releasing or reconciling funds held for payroll clients."
+Information returns,Reporting nonemployee and other reportable payments on 1099 forms.,1099 setup,"Recipient eligibility, identification and payment box mapping."
+Information returns,Reporting nonemployee and other reportable payments on 1099 forms.,1099 preparation,"Preparing, correcting or reconciling amounts on information returns."
+Information returns,Reporting nonemployee and other reportable payments on 1099 forms.,1099 filing,Submitting information returns and tracking acknowledgments or rejections.
+Information returns,Reporting nonemployee and other reportable payments on 1099 forms.,1099 delivery,Printing or providing recipient copies of information returns.
+Data exchange,Moving records between Accounting CS and external programs or files.,Spreadsheet import,"Mapping, validating or loading spreadsheet records excluding bank statements."
+Data exchange,Moving records between Accounting CS and external programs or files.,QuickBooks exchange,"Transferring lists, balances or transactions to or from QuickBooks."
+Data exchange,Moving records between Accounting CS and external programs or files.,Tax software integration,Transferring accounting balances or tax data to tax preparation software.
+Data exchange,Moving records between Accounting CS and external programs or files.,Document management,Sending documents to or retrieving them from integrated storage.
+Data exchange,Moving records between Accounting CS and external programs or files.,Data conversion,Converting legacy client data or migrating from another accounting package.
+Data exchange,Moving records between Accounting CS and external programs or files.,Third-party exchange,"Other external connectors, time imports or nonreport data exports."
+Client and employee services,Providing external users with online services and exchanging client or employee data.,Client Access setup,"Enabling client access, invitations, client logins and client user rights."
+Client and employee services,Providing external users with online services and exchanging client or employee data.,Client collaboration,"Sharing transactions, payroll input or changes between firm and client."
+Client and employee services,Providing external users with online services and exchanging client or employee data.,Employee portal access,"Employee self-service registration, invitations or login."
+Client and employee services,Providing external users with online services and exchanging client or employee data.,Employee documents,Viewing pay stubs and tax documents in employee self-service.
+Client and employee services,Providing external users with online services and exchanging client or employee data.,Email and notifications,"Sending messages, configuring mail or troubleshooting delivery across tasks."

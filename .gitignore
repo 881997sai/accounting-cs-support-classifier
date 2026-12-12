@@ -1,0 +1,6 @@
+.local_runtime/
+*.gguf
+__pycache__/
+*.zip
+.env
+*predictions.csv

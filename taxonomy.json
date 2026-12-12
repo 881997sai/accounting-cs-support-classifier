@@ -1,0 +1,176 @@
+{
+  "Payroll": {
+    "definition": "Configuring workers, processing payroll runs and delivering wages.",
+    "drivers": {
+      "Pay calculation": "Hours, rates, deductions, withholding or net amounts on paychecks.",
+      "Direct deposit": "Creating, transmitting or receiving direct deposits and ACH files.",
+      "Employee setup": "Employee profile, employment status and work location assignments.",
+      "Payroll schedules": "Pay frequencies, pay dates and payroll calendars.",
+      "Pay items and benefits": "Defining earnings, deductions, garnishments or employer contributions.",
+      "Leave accruals": "Tracking sick, vacation and other leave balances.",
+      "Time entry": "Entering or approving hours and timesheets before calculation.",
+      "Payroll run": "Creating, processing or finalizing batches of employee checks.",
+      "Payroll corrections": "Voids, reversals, reissues or edits to processed wages.",
+      "Historical payroll": "Entering prior checks, converted earnings or year-to-date amounts.",
+      "Special payroll": "Certified payroll, contractor jobs, union rates and workers compensation tracking.",
+      "Payroll posting": "Mapping or posting payroll distributions to the general ledger."
+    }
+  },
+  "Payroll compliance": {
+    "definition": "Preparing, correcting, submitting and delivering wage and payroll tax returns.",
+    "drivers": {
+      "Form content": "Missing employees, corrections or incorrect values on wage and payroll tax forms.",
+      "Electronic filing": "Submission, rejection, status or acknowledgement of payroll filings.",
+      "Form availability": "Release timing, unavailable filing periods or missing form versions.",
+      "Form printing and delivery": "Printing or distributing payroll returns and employee copies outside portals.",
+      "Filing enrollment": "Setting up agency credentials, authorization or electronic filing enrollment.",
+      "State file generation": "Building state or local upload files and magnetic media before transmission."
+    }
+  },
+  "Banking": {
+    "definition": "Configuring bank accounts, acquiring activity, processing checks and reconciling statements.",
+    "drivers": {
+      "Bank data intake": "Connecting feeds, retrieving activity or importing statement files.",
+      "Reconciliation": "Clearing, matching, balancing or reopening bank reconciliations.",
+      "Bank account setup": "Maintaining bank details, account associations and defaults.",
+      "Check printing": "Physical check stock, alignment, numbering and reprints including payroll.",
+      "Check writing": "Issuing or voiding nonpayroll checks outside bill payment.",
+      "Positive pay": "Generating bank check verification files or resolving format issues."
+    }
+  },
+  "General ledger": {
+    "definition": "Managing the chart, transaction posting, balances and accounting periods.",
+    "drivers": {
+      "Chart of accounts": "Account creation, numbering, types, merging and inactive accounts.",
+      "Journal entries": "Creating, correcting, reversing or posting journal transactions.",
+      "Write-up transactions": "Recording nonjournal checks, deposits, transfers or splits in the books.",
+      "Posting and balances": "Posting batches, opening balances or ledger totals that fail to tie.",
+      "Period and year close": "Advancing, locking, reopening or rolling forward book periods.",
+      "Account grouping and mapping": "Assigning grouping codes, tax codes or segment structures.",
+      "Budgeting": "Entering or maintaining budget amounts by account and period."
+    }
+  },
+  "Reporting": {
+    "definition": "Designing, running and distributing financial and operational reports.",
+    "drivers": {
+      "Report content": "Report selection, filters, periods, layout or incorrect displayed totals.",
+      "Report output": "Printing, previewing or exporting reports when output fails.",
+      "Report designer": "Editing saved report definitions, formulas or templates in the designer.",
+      "Report packages": "Combining reports into profiles or processing batches for several clients.",
+      "Document layouts": "Designing reusable check, invoice or other business document layouts."
+    }
+  },
+  "Application access": {
+    "definition": "Starting the product, signing in and controlling staff access.",
+    "drivers": {
+      "Launch or sign-in": "Failure to open the application or authenticate before entering it.",
+      "Staff permissions": "Staff rights to clients, screens and tasks after signing in.",
+      "Hosted session": "Opening or maintaining a remote or hosted desktop session."
+    }
+  },
+  "Needs clarification": {
+    "definition": "Cases requiring review because evidence is incomplete, conflicting or outside the current taxonomy.",
+    "drivers": {
+      "Insufficient detail": "Too little information to identify the task or specific symptom.",
+      "Ambiguous request": "Multiple plausible drivers with no clear primary request.",
+      "Unmapped technical issue": "A clear technical task falls outside every defined operational driver."
+    }
+  },
+  "Installation and licensing": {
+    "definition": "Deploying Accounting CS, keeping components current and activating licensed features.",
+    "drivers": {
+      "Installation": "Initial setup, prerequisites, workstation installs and repairs.",
+      "Software updates": "Downloading or applying program, data or tax table releases.",
+      "License activation": "Retrieving licenses or resolving missing licensed modules.",
+      "Server migration": "Moving the installation or shared directories to another host."
+    }
+  },
+  "Database and recovery": {
+    "definition": "Maintaining SQL connections, data availability and recoverable client records.",
+    "drivers": {
+      "SQL connectivity": "SQL instance, service or database connection errors.",
+      "Database maintenance": "Database upgrades, capacity, integrity and repair errors.",
+      "Shared files": "Shared folder paths, network access and file system rights across workstations.",
+      "Backup": "Creating or scheduling copies of firm or client data.",
+      "Restore": "Recovering clients or firm data from saved copies.",
+      "Record locking": "Concurrent edits, stale locks or clients reported in use.",
+      "Missing or inconsistent data": "Unexplained loss or corruption of stored records across views."
+    }
+  },
+  "Application behavior": {
+    "definition": "Runtime symptoms across the product when no specific failing workflow is identified.",
+    "drivers": {
+      "Crash or freeze": "Unexpected exits or unresponsive screens after startup.",
+      "Slow performance": "Long delays across clients or tasks without a specific error.",
+      "Display and navigation": "Window placement, scaling, menus and workspace preferences.",
+      "General runtime error": "Recurring application exceptions across screens with an identifiable error."
+    }
+  },
+  "Firm and client setup": {
+    "definition": "Managing firm defaults, staff profiles and client lifecycle settings.",
+    "drivers": {
+      "Firm configuration": "Firm identity, offices, global preferences and defaults.",
+      "Staff records": "Creating, editing or deactivating staff profiles apart from permissions.",
+      "Client creation and templates": "Adding, copying or templating client records.",
+      "Client maintenance": "Changing client identity, status, services or deletion settings.",
+      "Client periods": "Defining the fiscal calendar, processing frequency or year end."
+    }
+  },
+  "Accounts payable": {
+    "definition": "Managing vendor records, outstanding bills and payments to suppliers.",
+    "drivers": {
+      "Vendor setup": "Creating or maintaining supplier records and payment terms.",
+      "Bill entry": "Entering, changing or scheduling vendor invoices.",
+      "Bill payment": "Selecting, paying or voiding payables and electronic supplier payments.",
+      "Vendor credits and balances": "Applying supplier credits or resolving open payable balances."
+    }
+  },
+  "Accounts receivable": {
+    "definition": "Billing customers and tracking outstanding amounts and receipts.",
+    "drivers": {
+      "Customer setup": "Maintaining customer records, terms and billing defaults.",
+      "Invoices and items": "Creating sales items, invoices, recurring charges or sales tax lines.",
+      "Customer receipts": "Recording, allocating or reversing incoming payments.",
+      "Credits and collections": "Adjusting balances, credit memos, finance charges and customer statements."
+    }
+  },
+  "Payroll taxes and funding": {
+    "definition": "Configuring payroll tax obligations and moving funds to agencies or impound accounts.",
+    "drivers": {
+      "Tax setup": "Employer or employee jurisdictions, rates, exemptions and withholding settings.",
+      "Liability balances": "Creating, reconciling or adjusting accrued payroll tax and deduction obligations.",
+      "Agency payments": "Scheduling or transmitting tax deposits and other liability payments.",
+      "Impounding": "Collecting, releasing or reconciling funds held for payroll clients."
+    }
+  },
+  "Information returns": {
+    "definition": "Reporting nonemployee and other reportable payments on 1099 forms.",
+    "drivers": {
+      "1099 setup": "Recipient eligibility, identification and payment box mapping.",
+      "1099 preparation": "Preparing, correcting or reconciling amounts on information returns.",
+      "1099 filing": "Submitting information returns and tracking acknowledgments or rejections.",
+      "1099 delivery": "Printing or providing recipient copies of information returns."
+    }
+  },
+  "Data exchange": {
+    "definition": "Moving records between Accounting CS and external programs or files.",
+    "drivers": {
+      "Spreadsheet import": "Mapping, validating or loading spreadsheet records excluding bank statements.",
+      "QuickBooks exchange": "Transferring lists, balances or transactions to or from QuickBooks.",
+      "Tax software integration": "Transferring accounting balances or tax data to tax preparation software.",
+      "Document management": "Sending documents to or retrieving them from integrated storage.",
+      "Data conversion": "Converting legacy client data or migrating from another accounting package.",
+      "Third-party exchange": "Other external connectors, time imports or nonreport data exports."
+    }
+  },
+  "Client and employee services": {
+    "definition": "Providing external users with online services and exchanging client or employee data.",
+    "drivers": {
+      "Client Access setup": "Enabling client access, invitations, client logins and client user rights.",
+      "Client collaboration": "Sharing transactions, payroll input or changes between firm and client.",
+      "Employee portal access": "Employee self-service registration, invitations or login.",
+      "Employee documents": "Viewing pay stubs and tax documents in employee self-service.",
+      "Email and notifications": "Sending messages, configuring mail or troubleshooting delivery across tasks."
+    }
+  }
+}

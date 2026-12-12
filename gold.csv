@@ -1,0 +1,160 @@
+case_id,L1,L2
+ACS0001,Application access,Launch or sign-in
+ACS0002,Reporting,Report output
+ACS0003,General ledger,Chart of accounts
+ACS0004,Banking,Reconciliation
+ACS0005,Reporting,Report output
+ACS0006,Application access,Launch or sign-in
+ACS0007,Needs clarification,Ambiguous request
+ACS0008,Payroll compliance,Electronic filing
+ACS0009,Application access,Launch or sign-in
+ACS0010,Banking,Bank data intake
+ACS0011,Needs clarification,Insufficient detail
+ACS0012,Needs clarification,Insufficient detail
+ACS0013,Payroll compliance,Electronic filing
+ACS0014,Reporting,Report content
+ACS0015,Payroll compliance,Form content
+ACS0016,Banking,Reconciliation
+ACS0017,Application access,Staff permissions
+ACS0018,Needs clarification,Ambiguous request
+ACS0019,Payroll,Direct deposit
+ACS0020,Payroll compliance,Form content
+ACS0021,Application access,Staff permissions
+ACS0022,General ledger,Chart of accounts
+ACS0023,Reporting,Report designer
+ACS0024,Reporting,Report content
+ACS0025,Needs clarification,Ambiguous request
+ACS0026,General ledger,Journal entries
+ACS0027,Payroll,Pay calculation
+ACS0028,General ledger,Chart of accounts
+ACS0029,General ledger,Chart of accounts
+ACS0030,General ledger,Journal entries
+ACS0031,Banking,Reconciliation
+ACS0032,Payroll compliance,Electronic filing
+ACS0033,Payroll compliance,Electronic filing
+ACS0034,General ledger,Journal entries
+ACS0035,Application access,Staff permissions
+ACS0036,Payroll,Direct deposit
+ACS0037,Banking,Reconciliation
+ACS0038,Application access,Staff permissions
+ACS0039,Payroll,Pay calculation
+ACS0040,Payroll compliance,Form content
+ACS0041,General ledger,Chart of accounts
+ACS0042,General ledger,Journal entries
+ACS0043,Payroll compliance,Electronic filing
+ACS0044,General ledger,Journal entries
+ACS0045,Banking,Bank data intake
+ACS0046,Payroll,Pay calculation
+ACS0047,Payroll,Direct deposit
+ACS0048,Reporting,Report output
+ACS0049,Needs clarification,Insufficient detail
+ACS0050,Payroll,Direct deposit
+ACS0051,Application access,Launch or sign-in
+ACS0052,Payroll compliance,Electronic filing
+ACS0053,Needs clarification,Insufficient detail
+ACS0054,General ledger,Journal entries
+ACS0055,Payroll,Direct deposit
+ACS0056,Reporting,Report output
+ACS0057,Reporting,Report content
+ACS0058,Payroll,Pay calculation
+ACS0059,Reporting,Report output
+ACS0060,Reporting,Report content
+ACS0061,Needs clarification,Insufficient detail
+ACS0062,General ledger,Chart of accounts
+ACS0063,Application access,Launch or sign-in
+ACS0064,Needs clarification,Ambiguous request
+ACS0065,Reporting,Report content
+ACS0066,Banking,Bank data intake
+ACS0067,Application access,Staff permissions
+ACS0068,Application access,Launch or sign-in
+ACS0069,Banking,Bank data intake
+ACS0070,Banking,Bank data intake
+ACS0071,Needs clarification,Insufficient detail
+ACS0072,Needs clarification,Ambiguous request
+ACS0073,Payroll,Pay calculation
+ACS0074,Reporting,Report output
+ACS0075,Payroll,Direct deposit
+ACS0076,Application access,Staff permissions
+ACS0077,Payroll compliance,Form content
+ACS0078,Payroll compliance,Form content
+ACS0079,Banking,Bank data intake
+ACS0080,Banking,Reconciliation
+ACS0081,Banking,Reconciliation
+ACS0082,Payroll,Pay calculation
+ACS0083,Payroll compliance,Form content
+ACS0084,Needs clarification,Ambiguous request
+ACS0085,Payroll,Payroll posting
+ACS0086,Firm and client setup,Client periods
+ACS0087,Accounts receivable,Customer setup
+ACS0088,Database and recovery,Missing or inconsistent data
+ACS0089,Data exchange,Data conversion
+ACS0090,Installation and licensing,Installation
+ACS0091,Information returns,1099 preparation
+ACS0092,Information returns,1099 setup
+ACS0093,Data exchange,Spreadsheet import
+ACS0094,Payroll taxes and funding,Agency payments
+ACS0095,Banking,Positive pay
+ACS0096,Client and employee services,Email and notifications
+ACS0097,Client and employee services,Client collaboration
+ACS0098,Payroll,Time entry
+ACS0099,Data exchange,Document management
+ACS0100,Payroll,Payroll corrections
+ACS0101,Payroll,Payroll run
+ACS0102,Accounts receivable,Customer receipts
+ACS0103,Database and recovery,SQL connectivity
+ACS0104,Database and recovery,Shared files
+ACS0105,General ledger,Write-up transactions
+ACS0106,Payroll,Payroll schedules
+ACS0107,Installation and licensing,License activation
+ACS0108,Banking,Bank account setup
+ACS0109,Firm and client setup,Client maintenance
+ACS0110,Payroll,Leave accruals
+ACS0111,Payroll,Historical payroll
+ACS0112,Client and employee services,Employee portal access
+ACS0113,Payroll taxes and funding,Tax setup
+ACS0114,General ledger,Account grouping and mapping
+ACS0115,Payroll,Pay items and benefits
+ACS0116,Payroll,Special payroll
+ACS0117,Accounts receivable,Credits and collections
+ACS0118,Firm and client setup,Staff records
+ACS0119,Application behavior,Slow performance
+ACS0120,Payroll compliance,State file generation
+ACS0121,Application behavior,Display and navigation
+ACS0122,Database and recovery,Restore
+ACS0123,Firm and client setup,Client creation and templates
+ACS0124,Payroll compliance,Form printing and delivery
+ACS0125,Accounts payable,Vendor credits and balances
+ACS0126,Database and recovery,Database maintenance
+ACS0127,Application behavior,Crash or freeze
+ACS0128,Data exchange,Third-party exchange
+ACS0129,Banking,Check writing
+ACS0130,Client and employee services,Client Access setup
+ACS0131,Installation and licensing,Server migration
+ACS0132,Application access,Hosted session
+ACS0133,Data exchange,Tax software integration
+ACS0134,Payroll compliance,Form availability
+ACS0135,Accounts receivable,Invoices and items
+ACS0136,Accounts payable,Bill entry
+ACS0137,Needs clarification,Unmapped technical issue
+ACS0138,General ledger,Posting and balances
+ACS0139,Information returns,1099 filing
+ACS0140,Reporting,Report designer
+ACS0141,Payroll compliance,Filing enrollment
+ACS0142,Payroll taxes and funding,Liability balances
+ACS0143,Accounts payable,Vendor setup
+ACS0144,Firm and client setup,Firm configuration
+ACS0145,Installation and licensing,Software updates
+ACS0146,Database and recovery,Backup
+ACS0147,Accounts payable,Bill payment
+ACS0148,General ledger,Budgeting
+ACS0149,Client and employee services,Employee documents
+ACS0150,Payroll taxes and funding,Impounding
+ACS0151,Reporting,Document layouts
+ACS0152,Database and recovery,Record locking
+ACS0153,Payroll,Employee setup
+ACS0154,Information returns,1099 delivery
+ACS0155,General ledger,Period and year close
+ACS0156,Reporting,Report packages
+ACS0157,Data exchange,QuickBooks exchange
+ACS0158,Application behavior,General runtime error
+ACS0159,Banking,Check printing

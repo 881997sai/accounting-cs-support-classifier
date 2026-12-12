@@ -1,0 +1,160 @@
+case_id,subject,description
+ACS0001,login loop,sign in keeps coming back. other apps ok
+ACS0002,rpts,preview just spins any report
+ACS0003,wrong type,expense showing as asset in chart
+ACS0004,rec off .03,cleared all items still out
+ACS0005,excel,payroll register export hangs half way
+ACS0006,startup,hangs before client list comes up
+ACS0007,2 issues,need help adding gl acct and resetting bank feed
+ACS0008,ack?,W2s sent mon still pending
+ACS0009,cant get in,mfa code never arrives for acs
+ACS0010,bank pw changed,where reconnect feed in acs
+ACS0011,help,pls call
+ACS0012,acs,same issue as last time
+ACS0013,efile grayed,cant transmit state wh return
+ACS0014,bs,hide zero lines on balance sheet
+ACS0015,state return,wrong acct # pulling onto qtrly form
+ACS0016,match,one deposit on stmt for 3 receipts. how clear
+ACS0017,acs,where give preparer rights to edit vendors
+ACS0018,access,unsure if cant log in or just cant see client
+ACS0019,dd setup,split net btwn checking and savings?
+ACS0020,w2,box 12 blank for all
+ACS0021,new staff,logged in but no clients listed. admin sees all
+ACS0022,coa,wants longer acct numbers
+ACS0023,custom rpt,add employee id column to payroll summary
+ACS0024,missing dept,payroll register only shows sales. all selected
+ACS0025,dd?,"less in bank than expected, didnt check stub yet. calc or deposit?"
+ACS0026,wrong client,keyed whole batch of j/e under other co
+ACS0027,OT,time and half coming in as reg
+ACS0028,acct inactive,need 5100 back in dropdown
+ACS0029,new client,copy chart from another co?
+ACS0030,reverse,accrual needs to flip next mo
+ACS0031,old checks,cleared last yr back on outstanding list
+ACS0032,w-2,"file to SSA wont transmit, no msg"
+ACS0033,rejected,941 says duplicate. they swear never sent
+ACS0034,adj,cant key december aje period closed
+ACS0035,security,need read only for temp
+ACS0036,payroll,2 ees didnt get funds rest did
+ACS0037,beg bal wrong,prior stmt tied now opening diff
+ACS0038,pr missing,one user cant see payroll menu since role change
+ACS0039,PR question,"401k took twice on bonus ck, only 1 emp"
+ACS0040,forms,need corrected W2 for bad ssn. where start
+ACS0041,merge?,two office supplies accounts wants one
+ACS0042,je,wont save says out of bal. dr cr same
+ACS0043,bad ein,"got rejection back on 941, how resend"
+ACS0044,recurring,rent entry didnt roll to next month
+ACS0045,nothing since fri,bank feed quit pulling
+ACS0046,calc,salaried guy no gross when previewing checks
+ACS0047,ach rejected,bank says bad header. needs to resend today
+ACS0048,cut off,balance sheet right side missing on paper only
+ACS0049,bank,needs help w bank stuff
+ACS0050,file missing,created direct dep file cant find where it went
+ACS0051,acs down,splash then gone after update
+ACS0052,qtr end,how can she tell if 940 accepted
+ACS0053,payroll,question re payroll
+ACS0054,posted twice,how remove extra journal entry
+ACS0055,prenote,still getting paper ck after prenote
+ACS0056,save as,access denied saving GL report to shared folder
+ACS0057,P&L,need prior yr next to current
+ACS0058,ck short,ee short 80 this wk. same hrs per caller
+ACS0059,printer,ACS crashes printing trial balance
+ACS0060,trial bal,runs for jan even w feb selected
+ACS0061,forms,not working
+ACS0062,add gl,says already exists cant see it
+ACS0063,error opening,accounting cs wont launch on new pc
+ACS0064,w2,cant tell if missing on form or rejected by SSA. disconnected
+ACS0065,GL detail,total ok but wants each trans listed
+ACS0066,csv error,statement upload doesnt like date col
+ACS0067,denied,security group wont let her open reports. mgr can
+ACS0068,locked,too many password attempts at login
+ACS0069,missing feb,feed jumped jan to march
+ACS0070,dups,download brought same debits in twice
+ACS0071,error,getting msg. didnt write it down
+ACS0072,bank rec,missing checks. not sure if download failed or already cleared
+ACS0073,wrong rate,changed hourly amt yesterday still pays old amt
+ACS0074,pdf blank,preview fine saved income stmt empty
+ACS0075,urgent!!,uploaded payroll ach 2x per bank. cb asap
+ACS0076,rights,block staff from opening partners client
+ACS0077,941 off,line 2 doesnt agree w payroll summary
+ACS0078,940,wages not populating
+ACS0079,stmt import,qbo file not reading. 1 bank only
+ACS0080,undo,finished wrong month bank rec
+ACS0081,bank rec,finish button gray
+ACS0082,no fed w/h,why 0 FIT? new hire
+ACS0083,missing guy,"termed in feb, no W-2 generated"
+ACS0084,reports,either preview blank or no rows after filtering. caller checking
+ACS0085,pr to gl,wages posting to suspense
+ACS0086,fy,need june year end instead of dec
+ACS0087,customer,cant change default terms
+ACS0088,data gone,all vendors vanished overnight no filters
+ACS0089,conversion,legacy client conversion stops halfway
+ACS0090,setup dies,new pc workstation install rolls back
+ACS0091,1099 misc,rent amount doubled on form
+ACS0092,1099 vendor,where mark vendor for nec
+ACS0093,xlsx,employee import wont map columns
+ACS0094,eftps,tax payment rejected yesterday
+ACS0095,pos pay,bank says check file format invalid
+ACS0096,email,smtp error all outgoing mail
+ACS0097,hours,client submitted hours firm cant see them
+ACS0098,hrs,timesheet wont save for fri
+ACS0099,filecabinet,print to FCS missing drawer
+ACS0100,void,need reverse last weeks bonus check
+ACS0101,run pr,batch stuck processing no cks created
+ACS0102,cash rec,payment applied wrong invoice
+ACS0103,acs down,cant connect to sql instance since reboot
+ACS0104,path error,everyone lost shared data folder after drive remap
+ACS0105,split,cant split deposit across gl accts
+ACS0106,biweekly,wrong next check date
+ACS0107,lic,renewed but payroll still says unlicensed
+ACS0108,checking,need change default bank acct
+ACS0109,inactive,how reactivate old co
+ACS0110,pto,vac hours didnt carry over
+ACS0111,ytd,where enter wages from old provider
+ACS0112,ess,ee activation link expired
+ACS0113,local,new city tax not available in ee setup
+ACS0114,groupings,how assign tax code to new gl
+ACS0115,ded setup,need add new garnishment item
+ACS0116,wc,wrong workers comp class on job
+ACS0117,statement,paid inv still on cust stmt
+ACS0118,staff,new preparer id already taken
+ACS0119,slow,every click 20 sec all users
+ACS0120,state upload,cannot create wage file for state site
+ACS0121,cut off,buttons offscreen after monitor change
+ACS0122,restore,bak from friday not showing to restore
+ACS0123,copy client,new co didnt get template settings
+ACS0124,w2 print,employee copies not lining up
+ACS0125,credit,vendor credit wont apply to bill
+ACS0126,db full,sql size limit msg on save
+ACS0127,freezes,random screens go white have to end task
+ACS0128,time file,outside clock file wont import
+ACS0129,manual ck,need void handwritten check
+ACS0130,client access,owner never got invite
+ACS0131,move,need acs on replacement server
+ACS0132,virtual office,session drops every 5 mins
+ACS0133,ultratax,trial balance not pulling into UT
+ACS0134,forms update,new quarter 941 still unavailable
+ACS0135,ar,sales tax not on invoice
+ACS0136,ap,recurring bill missing this month
+ACS0137,new integration request,wants voice commands built into acs
+ACS0138,gl off,opening balances didnt post
+ACS0139,1099,irs rejected nec file
+ACS0140,designer,custom formula error in report designer
+ACS0141,pin,where enter reporting agent pin
+ACS0142,liab,paid fica still showing unpaid
+ACS0143,vendor,duplicate supplier id on add
+ACS0144,office,old firm address still in setup
+ACS0145,update,stuck applying latest release on server
+ACS0146,backup,fails on one client every night
+ACS0147,pay bills,open invoice not available to pay
+ACS0148,budget,cant enter next yr amounts
+ACS0149,stub,ee signed in latest paystub not there
+ACS0150,impound,funds pulled twice from client
+ACS0151,layout,add logo to invoice template
+ACS0152,locked out,says client in use but all staff out
+ACS0153,rehire,cant make termed ee active
+ACS0154,recipient copy,1099s printing blank
+ACS0155,close,retained earnings wrong after yr roll
+ACS0156,profile,only first rpt runs in group
+ACS0157,qb,vendor list didnt come over from quickbooks
+ACS0158,exception,null reference popping on every screen
+ACS0159,checks,stub prints too high on payroll checks
